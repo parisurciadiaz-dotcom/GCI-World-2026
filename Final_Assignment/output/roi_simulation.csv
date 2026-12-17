@@ -1,0 +1,4 @@
+Scenario,Cost / Customer ($),Success Rate,Campaign Cost ($),Retained Customers,1-Yr Revenue Saved ($),1-Yr Net Profit ($),1-Yr ROI (%),LTV Net Profit ($),LTV ROI (%)
+Conservative,70.0,20%,1400000.0,2988,2105464.32,705464.3199999998,50.4%,1683376.9600000004,120.2%
+Base Case (Recommended),60.0,30%,1200000.0,4482,3158196.48,1958196.48,163.2%,3425065.4400000004,285.4%
+Aggressive,50.0,40%,1000000.0,5976,4210928.64,3210928.6399999997,321.1%,5166753.920000001,516.7%
